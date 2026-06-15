@@ -1,0 +1,106 @@
+# Python
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+
+venv/
+env/
+ENV/
+.venv/
+
+# IDE
+
+.vscode/
+.idea/
+*.iml
+
+# OS Files
+
+.DS_Store
+Thumbs.db
+
+# Environment Variables / Secrets
+
+.env
+.env.*
+!.env.example
+
+# Python Packaging
+
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Testing / Coverage
+
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# Streamlit
+
+.streamlit/secrets.toml
+
+# Logs
+
+*.log
+
+# SQLite
+
+*.db
+*.sqlite3
+
+# Generated Reports
+
+reports/
+*.pdf
+*.json
+*.txt
+
+# Temporary Files
+
+temp/
+tmp/
+*.tmp
+
+# Oracle Client / Wallet Files
+
+wallet/
+network/admin/
+*.ora
+
+# Generated Explain Plans / Exports
+
+exports/
+
+# Local Configuration
+
+config.local.yaml
+config.local.yml
+config.local.json
+
+# Mac
+
+.AppleDouble
+.LSOverride
+
+# Windows
+
+Desktop.ini
+$RECYCLE.BIN/
+
+# Groq / Gemini / OpenAI Keys
+
+secrets.py
+credentials.py
+api_keys.py
